@@ -1,0 +1,22 @@
+# POO - Atelier complémentaire S19 : réponses écrites
+# Nom :
+# Date :
+
+
+## Exercice 3 - AA3 : déléguer la validation au domaine
+# Pourquoi laisser le constructeur valider (ISBN, bornes) et se contenter
+# d'attraper l'exception, plutôt que de revérifier dans le formulaire ?
+# Que gagne-t-on, que risque-t-on à dupliquer la règle dans l'interface ?
+
+
+
+
+## Exercice 5 - Diagnostic
+# Symptôme observé (quel type obtient-on, quel que soit le choix ?) :
+
+
+# Cause (à quel moment la valeur du QComboBox de type est-elle lue ?) :
+
+
+# Correction apportée :
+

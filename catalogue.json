@@ -1,0 +1,50 @@
+[
+  {
+    "type": "Livre",
+    "titre": "1984",
+    "auteur": "Orwell",
+    "isbn": "9780451524935",
+    "nb_pages": 328,
+    "annee": 1949,
+    "disponible": true
+  },
+  {
+    "type": "Livre",
+    "titre": "Le Nom de la rose",
+    "auteur": "Eco",
+    "isbn": "9782253033134",
+    "nb_pages": 640,
+    "annee": 1980,
+    "disponible": true
+  },
+  {
+    "type": "LivreNumerique",
+    "titre": "Le Petit Prince",
+    "auteur": "Saint-Exupéry",
+    "isbn": "9782070612758",
+    "nb_pages": 96,
+    "annee": 1943,
+    "disponible": true,
+    "format_fichier": "EPUB"
+  },
+  {
+    "type": "LivreNumerique",
+    "titre": "Fondation",
+    "auteur": "Asimov",
+    "isbn": "9782070360536",
+    "nb_pages": 256,
+    "annee": 1951,
+    "disponible": true,
+    "format_fichier": "PDF"
+  },
+  {
+    "type": "LivreAudio",
+    "titre": "L'Étranger",
+    "auteur": "Camus",
+    "isbn": "9782070360024",
+    "nb_pages": 159,
+    "annee": 1942,
+    "disponible": true,
+    "duree_minutes": 195
+  }
+]
